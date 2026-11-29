@@ -1,13 +1,13 @@
 # Guide coverage
 
-Generated 2026-11-28T16:50:28.491646+00:00
+Generated 2026-11-29T01:14:08.204587+00:00
 
-965 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+967 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 398 | 399 |
-| Plex TV | 0 | 16 |
+| Plex TV | 2 | 16 |
 | Tubi | 101 | 144 |
 | Samsung TV Plus | 364 | 391 |
 | Roku Channel | 20 | 32 |
@@ -18,22 +18,20 @@ Generated 2026-11-28T16:50:28.491646+00:00
 ## Missing schedules
 
 - Pluto TV: Stories by AMC — No unambiguous provider channel match
-- Plex TV: AccuWeather Now (1080p) — No unambiguous provider channel match
+- Plex TV: AccuWeather Now (1080p) — Matched but no unexpired programmes
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: Estrella News (1080p) — No unambiguous provider channel match
+- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
-- Plex TV: Hard Knocks (1080p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: Hi-YAH! (1080p) — No unambiguous provider channel match
-- Plex TV: History Hit (1080p) — No unambiguous provider channel match
+- Plex TV: Hard Knocks (1080p) [Not 24/7] — Matched but no unexpired programmes
+- Plex TV: Hi-YAH! (1080p) — Matched but no unexpired programmes
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: RCN Más (1080p) — No unambiguous provider channel match
-- Plex TV: SportsGrid (1080p) — No unambiguous provider channel match
-- Plex TV: USA Today (1080p) — No unambiguous provider channel match
-- Plex TV: Wonder (1080p) — No unambiguous provider channel match
-- Plex TV: Yahoo! Finance (1080p) — No unambiguous provider channel match
-- Plex TV: Yahoo! Finance (1080p) — No unambiguous provider channel match
+- Plex TV: RCN Más (1080p) — Matched but no unexpired programmes
+- Plex TV: USA Today (1080p) — Matched but no unexpired programmes
+- Plex TV: Wonder (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
 - Tubi: ABC 5 Boston MA (WCVB) (720p) — No unambiguous provider channel match
 - Tubi: ABC 7 Albuquerque NM (KOAT) (720p) — No unambiguous provider channel match
