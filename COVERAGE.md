@@ -1,15 +1,15 @@
 # Guide coverage
 
-Generated 2026-11-29T22:39:28.076078+00:00
+Generated 2026-11-30T08:09:01.963504+00:00
 
-965 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+963 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 398 | 399 |
 | Plex TV | 0 | 16 |
-| Tubi | 101 | 144 |
-| Samsung TV Plus | 364 | 391 |
+| Tubi | 100 | 144 |
+| Samsung TV Plus | 363 | 391 |
 | Roku Channel | 20 | 32 |
 | Xumo | 82 | 108 |
 | DistroTV | 0 | 10 |
@@ -76,6 +76,7 @@ Generated 2026-11-29T22:39:28.076078+00:00
 - Tubi: NBC 12 Winston-Salem NC (WXII) (720p) — No unambiguous provider channel match
 - Tubi: NBC 26 Green Bay WI (WGBA) (720p) — No unambiguous provider channel match
 - Tubi: NHL Network (1080p) — No unambiguous provider channel match
+- Tubi: Q2 News Billings (1080p) — No unambiguous provider channel match
 - Tubi: Total Crime (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Backstage (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: BBC Drama (1080p) [Geo-blocked] — No unambiguous provider channel match
@@ -86,6 +87,7 @@ Generated 2026-11-29T22:39:28.076078+00:00
 - Samsung TV Plus: Envoy FAST (720p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: FilmRise Westerns (720p) — No unambiguous provider channel match
 - Samsung TV Plus: Hallmark Movies & More (1080p) [Geo-blocked] — No unambiguous provider channel match
+- Samsung TV Plus: Hollywire (720p) — Matched but no unexpired programmes
 - Samsung TV Plus: K Drama by CJ ENM (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: K Food by CJ ENM (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: K POP by CJ ENM (1080p) — No unambiguous provider channel match
