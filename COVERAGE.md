@@ -1,15 +1,15 @@
 # Guide coverage
 
-Generated 2026-12-01T15:59:13.831356+00:00
+Generated 2026-12-02T13:50:23.642583+00:00
 
-963 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+969 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
-| Pluto TV | 397 | 399 |
-| Plex TV | 0 | 16 |
+| Pluto TV | 396 | 399 |
+| Plex TV | 10 | 16 |
 | Tubi | 100 | 144 |
-| Samsung TV Plus | 364 | 391 |
+| Samsung TV Plus | 361 | 391 |
 | Roku Channel | 20 | 32 |
 | Xumo | 82 | 108 |
 | DistroTV | 0 | 10 |
@@ -17,24 +17,15 @@ Generated 2026-12-01T15:59:13.831356+00:00
 
 ## Missing schedules
 
+- Pluto TV: Ebony TV Drama (720p) — No unambiguous provider channel match
 - Pluto TV: GrowthDay Network (720p) — No unambiguous provider channel match
 - Pluto TV: Stories by AMC — No unambiguous provider channel match
-- Plex TV: AccuWeather Now (1080p) — No unambiguous provider channel match
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: Estrella News (1080p) — No unambiguous provider channel match
+- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
-- Plex TV: Hard Knocks (1080p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: Hi-YAH! (1080p) — No unambiguous provider channel match
-- Plex TV: History Hit (1080p) — No unambiguous provider channel match
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: RCN Más (1080p) — No unambiguous provider channel match
-- Plex TV: SportsGrid (1080p) — No unambiguous provider channel match
-- Plex TV: USA Today (1080p) — No unambiguous provider channel match
-- Plex TV: Wonder (1080p) — No unambiguous provider channel match
-- Plex TV: Yahoo! Finance (1080p) — No unambiguous provider channel match
-- Plex TV: Yahoo! Finance (1080p) — No unambiguous provider channel match
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
 - Tubi: ABC 5 Boston MA (WCVB) (720p) — No unambiguous provider channel match
 - Tubi: ABC 7 Albuquerque NM (KOAT) (720p) — No unambiguous provider channel match
@@ -96,10 +87,13 @@ Generated 2026-12-01T15:59:13.831356+00:00
 - Samsung TV Plus: MagellanTV TV Now (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: Miramax Channel (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: Outdoor America (1080p) — No unambiguous provider channel match
+- Samsung TV Plus: Overtime (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Pac 12 Insider (1080p) — No unambiguous provider channel match
+- Samsung TV Plus: PBS Digital Studios (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: TED (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Tennis Channel 2 (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: The Young Turks (TYT) (720p) — No unambiguous provider channel match
+- Samsung TV Plus: Toon Goggles (720p) — Matched but no unexpired programmes
 - Samsung TV Plus: Toon Goggles Junior (720p) — No unambiguous provider channel match
 - Samsung TV Plus: Vevo Retro Rock (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Victory+ (1080p) — No unambiguous provider channel match
