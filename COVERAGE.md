@@ -1,16 +1,16 @@
 # Guide coverage
 
-Generated 2026-12-05T17:09:24.668488+00:00
+Generated 2026-12-06T01:39:50.547794+00:00
 
-971 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+961 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
-| Plex TV | 10 | 16 |
+| Plex TV | 1 | 16 |
 | Tubi | 101 | 144 |
 | Samsung TV Plus | 362 | 391 |
-| Roku Channel | 20 | 32 |
+| Roku Channel | 19 | 32 |
 | Xumo | 82 | 108 |
 | DistroTV | 0 | 10 |
 | Stirr | 0 | 67 |
@@ -20,12 +20,21 @@ Generated 2026-12-05T17:09:24.668488+00:00
 - Pluto TV: Ebony TV Drama (720p) — No unambiguous provider channel match
 - Pluto TV: GrowthDay Network (720p) — No unambiguous provider channel match
 - Pluto TV: Stories by AMC — No unambiguous provider channel match
+- Plex TV: AccuWeather Now (1080p) — Matched but no unexpired programmes
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
 - Plex TV: Hard Knocks (1080p) [Not 24/7] — Matched but no unexpired programmes
+- Plex TV: History Hit (1080p) — Matched but no unexpired programmes
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: RCN Más (1080p) — Matched but no unexpired programmes
+- Plex TV: SportsGrid (1080p) — Matched but no unexpired programmes
+- Plex TV: USA Today (1080p) — Matched but no unexpired programmes
+- Plex TV: Wonder (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
 - Tubi: ABC 5 Boston MA (WCVB) (720p) — No unambiguous provider channel match
 - Tubi: ABC 7 Albuquerque NM (KOAT) (720p) — No unambiguous provider channel match
@@ -98,6 +107,7 @@ Generated 2026-12-05T17:09:24.668488+00:00
 - Samsung TV Plus: WeatherNation Charlotte (720p) — No unambiguous provider channel match
 - Samsung TV Plus: Winter Vibes (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Young Hollywood (720p) — No unambiguous provider channel match
+- Roku Channel: Baywatch (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Roku Channel: BBC Doctor Who Classic (1080p) — No unambiguous provider channel match
 - Roku Channel: Cinevault 80s (540p) [Geo-blocked] — No unambiguous provider channel match
 - Roku Channel: Cinevault Murder and Mayhem (540p) — No unambiguous provider channel match
