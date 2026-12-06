@@ -1,13 +1,13 @@
 # Guide coverage
 
-Generated 2026-12-06T13:23:16.359735+00:00
+Generated 2026-12-06T22:45:38.580256+00:00
 
-969 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+968 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
-| Plex TV | 9 | 16 |
+| Plex TV | 8 | 16 |
 | Tubi | 100 | 144 |
 | Samsung TV Plus | 362 | 391 |
 | Roku Channel | 20 | 32 |
@@ -27,6 +27,7 @@ Generated 2026-12-06T13:23:16.359735+00:00
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
 - Plex TV: Hard Knocks (1080p) [Not 24/7] — Matched but no unexpired programmes
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: USA Today (1080p) — Matched but no unexpired programmes
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
 - Tubi: ABC 5 Boston MA (WCVB) (720p) — No unambiguous provider channel match
 - Tubi: ABC 7 Albuquerque NM (KOAT) (720p) — No unambiguous provider channel match
