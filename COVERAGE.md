@@ -1,13 +1,13 @@
 # Guide coverage
 
-Generated 2026-12-12T05:48:57.830831+00:00
+Generated 2026-12-13T00:00:33.891021+00:00
 
-969 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+961 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
-| Plex TV | 11 | 16 |
+| Plex TV | 3 | 16 |
 | Tubi | 100 | 144 |
 | Samsung TV Plus | 360 | 391 |
 | Roku Channel | 20 | 32 |
@@ -20,11 +20,19 @@ Generated 2026-12-12T05:48:57.830831+00:00
 - Pluto TV: Ebony TV Drama (720p) — No unambiguous provider channel match
 - Pluto TV: GrowthDay Network (720p) — No unambiguous provider channel match
 - Pluto TV: Stories by AMC — No unambiguous provider channel match
+- Plex TV: AccuWeather Now (1080p) — Matched but no unexpired programmes
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
+- Plex TV: Hard Knocks (1080p) [Not 24/7] — Matched but no unexpired programmes
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: RCN Más (1080p) — Matched but no unexpired programmes
+- Plex TV: SportsGrid (1080p) — Matched but no unexpired programmes
+- Plex TV: USA Today (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
+- Plex TV: Yahoo! Finance (1080p) — Matched but no unexpired programmes
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
 - Tubi: ABC 5 Boston MA (WCVB) (720p) — No unambiguous provider channel match
 - Tubi: ABC 7 Albuquerque NM (KOAT) (720p) — No unambiguous provider channel match
