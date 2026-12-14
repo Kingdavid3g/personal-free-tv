@@ -1,16 +1,16 @@
 # Guide coverage
 
-Generated 2026-12-13T13:19:40.197652+00:00
+Generated 2026-12-14T06:23:55.494881+00:00
 
-969 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+950 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
-| Plex TV | 10 | 16 |
+| Plex TV | 11 | 16 |
 | Tubi | 101 | 144 |
 | Samsung TV Plus | 360 | 391 |
-| Roku Channel | 20 | 32 |
+| Roku Channel | 0 | 32 |
 | Xumo | 82 | 108 |
 | DistroTV | 0 | 10 |
 | Stirr | 0 | 67 |
@@ -23,7 +23,6 @@ Generated 2026-12-13T13:19:40.197652+00:00
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
-- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
@@ -100,17 +99,37 @@ Generated 2026-12-13T13:19:40.197652+00:00
 - Samsung TV Plus: Winter Vibes (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: WSOC Charlotte (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: Young Hollywood (720p) — No unambiguous provider channel match
+- Roku Channel: AccuWeather Now (1080p) [Geo-blocked] — Matched but no unexpired programmes
+- Roku Channel: Antiques Roadshow UK (1080p) — Matched but no unexpired programmes
+- Roku Channel: Baby Shark TV (1080p) — Matched but no unexpired programmes
+- Roku Channel: Baywatch (1080p) [Geo-blocked] — Matched but no unexpired programmes
 - Roku Channel: BBC Doctor Who Classic (1080p) — No unambiguous provider channel match
 - Roku Channel: Cinevault 80s (540p) [Geo-blocked] — No unambiguous provider channel match
+- Roku Channel: Cinevault Classics (540p) — Matched but no unexpired programmes
 - Roku Channel: Cinevault Murder and Mayhem (540p) — No unambiguous provider channel match
+- Roku Channel: Cinevault Westerns (540p) [Geo-blocked] — Matched but no unexpired programmes
+- Roku Channel: Circle (1080p) — Matched but no unexpired programmes
+- Roku Channel: Estrella News (1080p) — Matched but no unexpired programmes
 - Roku Channel: Estrella TV East (1080p) — No unambiguous provider channel match
 - Roku Channel: Impossible Quiz Show (1080p) — No unambiguous provider channel match
+- Roku Channel: Maverick Black Cinema (1080p) — Matched but no unexpired programmes
+- Roku Channel: Midsomer Murders (1080p) — Matched but no unexpired programmes
+- Roku Channel: Moonbug Kids (1080p) — Matched but no unexpired programmes
 - Roku Channel: MST3K (1080p) — No unambiguous provider channel match
+- Roku Channel: Newsmax 2 (1080p) [Geo-blocked] — Matched but no unexpired programmes
+- Roku Channel: OAN Plus (1080p) — Matched but no unexpired programmes
 - Roku Channel: Outside TV (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Roku Channel: Pac 12 Insider (1080p) — No unambiguous provider channel match
 - Roku Channel: RCN Mas — No unambiguous provider channel match
+- Roku Channel: Real Crime (1080p) [Geo-blocked] — Matched but no unexpired programmes
 - Roku Channel: Runtime Espanol (720p) — No unambiguous provider channel match
+- Roku Channel: Spark TV (1080p) — Matched but no unexpired programmes
 - Roku Channel: Spark TV Luz & Amor (1080p) — No unambiguous provider channel match
+- Roku Channel: Super Simple Songs (1080p) — Matched but no unexpired programmes
+- Roku Channel: Supermarket Sweep (1080p) [Geo-blocked] — Matched but no unexpired programmes
+- Roku Channel: Swerve Combat (1080p) — Matched but no unexpired programmes
+- Roku Channel: The Price Is Right: The Barker Era (1080p) [Geo-blocked] — Matched but no unexpired programmes
+- Roku Channel: This Old House (1080p) — Matched but no unexpired programmes
 - Roku Channel: Yahoo! Finance (1080p) — No unambiguous provider channel match
 - Xumo: Alien Nation (1080p) — No unambiguous provider channel match
 - Xumo: Backstage (1080p) [Geo-blocked] — No unambiguous provider channel match
