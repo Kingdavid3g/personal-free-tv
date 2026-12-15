@@ -1,14 +1,14 @@
 # Guide coverage
 
-Generated 2026-12-14T06:23:55.494881+00:00
+Generated 2026-12-15T04:59:55.704970+00:00
 
-950 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+949 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
 | Plex TV | 11 | 16 |
-| Tubi | 101 | 144 |
+| Tubi | 100 | 144 |
 | Samsung TV Plus | 360 | 391 |
 | Roku Channel | 0 | 32 |
 | Xumo | 82 | 108 |
@@ -67,6 +67,7 @@ Generated 2026-12-14T06:23:55.494881+00:00
 - Tubi: NBC 12 Winston-Salem NC (WXII) (720p) — No unambiguous provider channel match
 - Tubi: NBC 26 Green Bay WI (WGBA) (720p) — No unambiguous provider channel match
 - Tubi: NHL Network (1080p) — No unambiguous provider channel match
+- Tubi: Q2 News Billings (1080p) — No unambiguous provider channel match
 - Tubi: Total Crime (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Backstage (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: BBC Drama (1080p) [Geo-blocked] — No unambiguous provider channel match
