@@ -1,15 +1,15 @@
 # Guide coverage
 
-Generated 2026-12-24T00:15:33.653576+00:00
+Generated 2026-12-24T06:06:49.469611+00:00
 
-867 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+868 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
 | Plex TV | 11 | 16 |
 | Tubi | 0 | 144 |
-| Samsung TV Plus | 359 | 391 |
+| Samsung TV Plus | 360 | 391 |
 | Roku Channel | 19 | 32 |
 | Xumo | 82 | 108 |
 | DistroTV | 0 | 10 |
@@ -194,7 +194,6 @@ Generated 2026-12-24T00:15:33.653576+00:00
 - Samsung TV Plus: Tennis Channel 2 (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: The Young Turks (TYT) (720p) — No unambiguous provider channel match
 - Samsung TV Plus: Toon Goggles Junior (720p) — No unambiguous provider channel match
-- Samsung TV Plus: Unbeaten Sports Channel (1080p) — Matched but no unexpired programmes
 - Samsung TV Plus: Vevo Retro Rock (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Victory+ (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: WBTV News (720p) — No unambiguous provider channel match
