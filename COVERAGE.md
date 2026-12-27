@@ -1,13 +1,13 @@
 # Guide coverage
 
-Generated 2026-12-26T20:05:57.068059+00:00
+Generated 2026-12-27T05:37:23.526559+00:00
 
-868 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+867 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
 | Pluto TV | 396 | 399 |
-| Plex TV | 11 | 16 |
+| Plex TV | 10 | 16 |
 | Tubi | 0 | 144 |
 | Samsung TV Plus | 360 | 391 |
 | Roku Channel | 19 | 32 |
@@ -23,6 +23,7 @@ Generated 2026-12-26T20:05:57.068059+00:00
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
 - Plex TV: Choppertown (720p) [Not 24/7] — No unambiguous provider channel match
+- Plex TV: Estrella News (1080p) — Matched but no unexpired programmes
 - Plex TV: Estrella TV East (1080p) — No unambiguous provider channel match
 - Plex TV: Humor Mill (1080p) [Not 24/7] — No unambiguous provider channel match
 - Tubi: ABC 2 Baltimore MD (WMAR) (720p) — No unambiguous provider channel match
