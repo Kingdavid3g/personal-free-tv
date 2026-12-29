@@ -1125,11 +1125,11 @@ https://d1oefjzrirx6fc.cloudfront.net/21_Jump_Street_SONO6.m3u8
 https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4800001W5_20260421T133700SQUARE.png&h=250" tvg-id="pftv.d32b7dd5dc19770865aa" group-title="Samsung TV Plus",ABC 20/20 (1080p)
 https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png&h=250" tvg-id="pftv.5e4132037c80ca7497a7" group-title="Samsung TV Plus",ABC News Live (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.5e4132037c80ca7497a7" group-title="Samsung TV Plus",ABC News Live (1080p) [Geo-blocked]
 https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
 #EXTINF:-1 tvg-id="pftv.a57e26816252a4a956ea" group-title="Samsung TV Plus",ACC Digital Network (1080p)
 https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US50000551O_20260421T133704SQUARE.png&h=250" tvg-id="pftv.48286596fa9a48a716cc" group-title="Samsung TV Plus",AccuWeather NOW (1080p)
+#EXTINF:-1 tvg-id="pftv.48286596fa9a48a716cc" group-title="Samsung TV Plus",AccuWeather NOW (1080p)
 https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US35000201T_20260609T035122SQUARE.png&h=250" tvg-id="pftv.6c50c3c46f1f0b76ea5a" group-title="Samsung TV Plus",Acorn TV Mysteries (720p)
 https://d25ms2fshb3tcf.cloudfront.net/playlist.m3u8
@@ -1147,19 +1147,19 @@ https://pb-6pmy4e08w6rny.akamaized.net/playlist.m3u8
 https://pb-amiq9wz02dhco.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300022FH_20250304T041443SQUARE.png&h=250" tvg-id="pftv.5286e5b51b0f5c5bfdf8" group-title="Samsung TV Plus",ALLBLK Gems (720p)
 https://df1zke3zj042m.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD27000156I_20260303T070409SQUARE.png&h=250" tvg-id="pftv.349cd6cb1a2d573a6c92" group-title="Samsung TV Plus",Alone By History (720p)
+#EXTINF:-1 tvg-id="pftv.349cd6cb1a2d573a6c92" group-title="Samsung TV Plus",Alone By History (720p)
 https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.92928badd60b02a23bee" group-title="Samsung TV Plus",Always Funny Videos (720p)
 https://d24l3uppudokci.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.df0e1f58d4b48e70e4a6" group-title="Samsung TV Plus",AMC en Español (720p) [Geo-blocked]
 https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500006VF_20251219T231953SQUARE.png&h=250" tvg-id="pftv.20b0c93ff8042cdc9dfb" group-title="Samsung TV Plus",America's Got Talent (720p)
+#EXTINF:-1 tvg-id="pftv.20b0c93ff8042cdc9dfb" group-title="Samsung TV Plus",America's Got Talent (720p)
 https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800002KI_20251125T030823SQUARE.png&h=250" tvg-id="pftv.ae5a4a73d718564b81f5" group-title="Samsung TV Plus",America's Test Kitchen (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.ae5a4a73d718564b81f5" group-title="Samsung TV Plus",America's Test Kitchen (1080p) [Geo-blocked]
 https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD42000250Q_20260901T055738SQUARE.png&h=250" tvg-id="pftv.d44f346aa3631163cff4" group-title="Samsung TV Plus",American Crimes (1080p) [Geo-blocked]
 https://pb-kdyzf3w51y7oz.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500041ZF_20261016T224622SQUARE.png&h=250" tvg-id="pftv.58b6fe036ef8a2e16faa" group-title="Samsung TV Plus",American Pickers by History (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.58b6fe036ef8a2e16faa" group-title="Samsung TV Plus",American Pickers by History (1080p) [Geo-blocked]
 https://pb-k9ikw6ov8z4qi.akamaized.net/American_Pickers_by_History.m3u8
 #EXTINF:-1 tvg-id="pftv.bfe14e16c9db4efcab0c" group-title="Samsung TV Plus",Ancient Aliens (720p) [Geo-blocked]
 https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1167,11 +1167,11 @@ https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsunghea
 https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US15000032I_20260421T141933SQUARE.png&h=250" tvg-id="pftv.f0293d4d846ba1e27ee8" group-title="Samsung TV Plus",ANIME x HIDIVE (720p) [Geo-blocked]
 https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600018CF_20260907T200500SQUARE.png&h=250" tvg-id="pftv.c44b98e7ff0c8388f932" group-title="Samsung TV Plus",Antiques Roadshow UK (720p)
+#EXTINF:-1 tvg-id="pftv.c44b98e7ff0c8388f932" group-title="Samsung TV Plus",Antiques Roadshow UK (720p)
 https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000138Y_20240520T221410SQUARE.png&h=250" tvg-id="pftv.ff12378b4e6c443088aa" group-title="Samsung TV Plus",At Home with Family Handyman (720p)
+#EXTINF:-1 tvg-id="pftv.ff12378b4e6c443088aa" group-title="Samsung TV Plus",At Home with Family Handyman (720p)
 https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200020Z0_20250826T234514SQUARE.png&h=250" tvg-id="pftv.6b07e090c2004d05f869" group-title="Samsung TV Plus",Ax Men (720p)
+#EXTINF:-1 tvg-id="pftv.6b07e090c2004d05f869" group-title="Samsung TV Plus",Ax Men (720p)
 https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD350002338_20260414T005514SQUARE.png&h=250" tvg-id="pftv.17dddb0803f0932eeb7b" group-title="Samsung TV Plus",Baby Einstein (720p)
 https://ds25p79iq4576.cloudfront.net/master.m3u8
@@ -1191,11 +1191,11 @@ https://d1em2hga7sgumq.cloudfront.net/playlist.m3u8
 https://pb-0ix3l1oxmg1fj.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700001RW_20261023T182355SQUARE.png&h=250" tvg-id="pftv.6e1334b07ddbd07f7cee" group-title="Samsung TV Plus",BBC Earth (1080p) [Geo-blocked]
 https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC6000108Z_20260421T143120SQUARE.png&h=250" tvg-id="pftv.1f2e287c7a9c8f017006" group-title="Samsung TV Plus",BBC Food (1080p)
+#EXTINF:-1 tvg-id="pftv.1f2e287c7a9c8f017006" group-title="Samsung TV Plus",BBC Food (1080p)
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600017FG_20260421T143123SQUARE.png&h=250" tvg-id="pftv.44e2a6cb4a87079e95d2" group-title="Samsung TV Plus",BBC Home & Garden (1080p)
+#EXTINF:-1 tvg-id="pftv.44e2a6cb4a87079e95d2" group-title="Samsung TV Plus",BBC Home & Garden (1080p)
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000033L_20260421T133849SQUARE.png&h=250" tvg-id="pftv.794c2cfa1f57aa76e4be" group-title="Samsung TV Plus",BBC News (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.794c2cfa1f57aa76e4be" group-title="Samsung TV Plus",BBC News (1080p) [Geo-blocked]
 https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US14000119Q_20260421T143158SQUARE.png&h=250" tvg-id="pftv.17cd304f27b3d6bed414" group-title="Samsung TV Plus",Beach Bonfire Vibes (1080p)
 https://d104o6d3ybbtr3.cloudfront.net/playlist.m3u8
@@ -1219,11 +1219,11 @@ https://dkaiai6digij6.cloudfront.net/Lights_Legends_Icons.m3u8
 https://d3s08lnvd4zcd7.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886061/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US9000032J_20260414T005522SQUARE.png&h=250" tvg-id="pftv.293df4e820ea2661c6db" group-title="Samsung TV Plus",Blippi (1080p)
 https://d2p70ev1g5q1aj.cloudfront.net/Blippi_SONO46.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ30000041W_20260421T133707SQUARE.png&h=250" tvg-id="pftv.1694b276eca356fdf6b3" group-title="Samsung TV Plus",Bloomberg Originals (1080p)
+#EXTINF:-1 tvg-id="pftv.1694b276eca356fdf6b3" group-title="Samsung TV Plus",Bloomberg Originals (1080p)
 https://d3qwwydnxv5vo9.cloudfront.net/v1/bloomberg_quicktake_3/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400011A8_20260421T133416SQUARE.png&h=250" tvg-id="pftv.1120864ef187ac9377d9" group-title="Samsung TV Plus",Bloomberg TV+ (2160p)
+#EXTINF:-1 tvg-id="pftv.1120864ef187ac9377d9" group-title="Samsung TV Plus",Bloomberg TV+ (2160p)
 https://d2d98ykcmmhgd4.cloudfront.net/v1/bloomberg_bloombergtv_2/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC44000226R_20240625T011313SQUARE.png&h=250" tvg-id="pftv.85352a5c095cfc435235" group-title="Samsung TV Plus",bon appétit (1080p)
+#EXTINF:-1 tvg-id="pftv.85352a5c095cfc435235" group-title="Samsung TV Plus",bon appétit (1080p)
 https://bonappetit-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900010UT_20260421T133757SQUARE.png&h=250" tvg-id="pftv.9073e7c129c174cfd6ae" group-title="Samsung TV Plus",Bondi Rescue (1080p) [Geo-blocked]
 https://pb-xcqdiadvt1x0q.akamaized.net/playlist.m3u8
@@ -1239,7 +1239,7 @@ https://pb-46i4usnz2g1z1.akamaized.net/Bring_It.m3u8
 https://pb-ippotemhtglhp.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400006304_20260310T031304SQUARE.png&h=250" tvg-id="pftv.d676a06116b8dc18375f" group-title="Samsung TV Plus",BuzzFeed Celeb (1080p)
 https://d1gdoah3axw004.cloudfront.net/BuzzFeed_Celeb.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600021HU_20251028T011043SQUARE.png&h=250" tvg-id="pftv.8facd484045dc05f1959" group-title="Samsung TV Plus",BuzzFeed Tasty (1080p)
+#EXTINF:-1 tvg-id="pftv.8facd484045dc05f1959" group-title="Samsung TV Plus",BuzzFeed Tasty (1080p)
 https://d2tlbbjop5ksk2.cloudfront.net/BuzzFeed_Tasty.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600022YJ_20260421T133748SQUARE.png&h=250" tvg-id="pftv.62a4c64437bb64e78fb8" group-title="Samsung TV Plus",BuzzFeed Unsolved (1080p)
 https://d1727vwt6h9ghr.cloudfront.net/BuzzFeed_Unsolved.m3u8
@@ -1251,7 +1251,7 @@ https://d2mshoh3usf646.cloudfront.net/playlist.m3u8
 https://d1bcz21zn68he1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700007CV_20251125T030913SQUARE.png&h=250" tvg-id="pftv.ec3640ced2a8222ad382" group-title="Samsung TV Plus",Caught on Tape (1080p) [Geo-blocked]
 https://pb-chkjjtiael60a.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400003OU_20251125T030832SQUARE.png&h=250" tvg-id="pftv.ee7d462291068c58860f" group-title="Samsung TV Plus",CBC News (1080p)
+#EXTINF:-1 tvg-id="pftv.ee7d462291068c58860f" group-title="Samsung TV Plus",CBC News (1080p)
 https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2100006EH_20261109T015452SQUARE.png&h=250" tvg-id="pftv.357dcc22245eeec64e9b" group-title="Samsung TV Plus",Challenge Accepted (1080p)
 https://d1vy897y7cwgcv.cloudfront.net/playlist.m3u8
@@ -1277,7 +1277,7 @@ https://d32e935uzaanj4.cloudfront.net/e66911c8_a9c5_4206_979f_1ad694dcb8ad/hls/p
 https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900005NW_20260421T143334SQUARE.png&h=250" tvg-id="pftv.a98d9a1f3dcee6c69eeb" group-title="Samsung TV Plus",Cozy Vibes (1080p)
 https://d2tyl7oi9wycxs.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600023WY_20251028T011053SQUARE.png&h=250" tvg-id="pftv.b0aecbc54c9bfc4cdb60" group-title="Samsung TV Plus",CraftsyTV (1080p)
+#EXTINF:-1 tvg-id="pftv.b0aecbc54c9bfc4cdb60" group-title="Samsung TV Plus",CraftsyTV (1080p)
 https://d2lgb18e46c3by.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508703A_20261009T160516SQUARE.png&h=250" tvg-id="pftv.0d36ef252fed76364f17" group-title="Samsung TV Plus",Crime 24/7 (720p) [Geo-blocked]
 https://pb-l3ocdsysqugbb.akamaized.net/v1/aenetworks_crime247_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1305,9 +1305,9 @@ https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/h
 https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400017N3_20240625T011308SQUARE.png&h=250" tvg-id="pftv.1d4d2066eefddbd82fe0" group-title="Samsung TV Plus",Deal or No Deal (1080p) [Geo-blocked]
 https://pb-gnznqq6l66wre.akamaized.net/Deal_or_No_Deal.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000246M_20260721T032926SQUARE.png&h=250" tvg-id="pftv.82b3ccf5801be851cf35" group-title="Samsung TV Plus",Deal Zone (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.82b3ccf5801be851cf35" group-title="Samsung TV Plus",Deal Zone (720p) [Geo-blocked]
 https://pb-2x4r5igjtn1o7.akamaized.net/v1/aenetworks_dealzone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900007HA_20260421T133754SQUARE.png&h=250" tvg-id="pftv.ac2df554a3ee61983765" group-title="Samsung TV Plus",Death Valley Days (1080p)
+#EXTINF:-1 tvg-id="pftv.ac2df554a3ee61983765" group-title="Samsung TV Plus",Death Valley Days (1080p)
 https://d49k4i5y48mxv.cloudfront.net/SONO66.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700010XU_20260428T031958SQUARE.png&h=250" tvg-id="pftv.0d1ea8a8c3bcc1610299" group-title="Samsung TV Plus",Degrassi (720p)
 https://d3537vnymvfque.cloudfront.net/playlist.m3u8
@@ -1341,11 +1341,11 @@ https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC6000225M_20250602T231429SQUARE.png&h=250" tvg-id="pftv.edddc841002525a8b80c" group-title="Samsung TV Plus",ElectricNOW (1080p) [Geo-blocked]
 https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500010B0_20250729T010433SQUARE.png&h=250" tvg-id="pftv.7828fa2ce96d83038e89" group-title="Samsung TV Plus",Emeril Lagasse Channel (1080p)
+#EXTINF:-1 tvg-id="pftv.7828fa2ce96d83038e89" group-title="Samsung TV Plus",Emeril Lagasse Channel (1080p)
 https://d1ahlswyjfz32r.cloudfront.net/Emeril_Lagasse.m3u8
 #EXTINF:-1 tvg-id="pftv.6a5e2561f1f7b30a47eb" group-title="Samsung TV Plus",Envoy FAST (720p) [Geo-blocked]
 https://pb-5uxlaafha3oi7.akamaized.net/ABR.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000017HT_20260407T042323SQUARE.png&h=250" tvg-id="pftv.9880336000b37995a7f0" group-title="Samsung TV Plus",Epic Gardening TV (1080p)
+#EXTINF:-1 tvg-id="pftv.9880336000b37995a7f0" group-title="Samsung TV Plus",Epic Gardening TV (1080p)
 https://d310j9emjmcwry.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.f1e8962d4efde2ebffec" group-title="Samsung TV Plus",ESPN8 The Ocho (1080p)
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
@@ -1357,7 +1357,7 @@ https://estrellanews-samsung-us.amagi.tv/playlist.m3u8
 https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8
 #EXTINF:-1 tvg-id="pftv.df295aaf3c63d5cb52eb" group-title="Samsung TV Plus",FailArmy (720p) [Geo-blocked]
 https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300002Q6_20260421T142906SQUARE.png&h=250" tvg-id="pftv.bfcae4d43c03c739b096" group-title="Samsung TV Plus",Fear Factor (1080p)
+#EXTINF:-1 tvg-id="pftv.bfcae4d43c03c739b096" group-title="Samsung TV Plus",Fear Factor (1080p)
 https://d2y1l0qikd751h.cloudfront.net/Fear_Factor.m3u8
 #EXTINF:-1 tvg-id="pftv.c37dd0641e76f4d5efd3" group-title="Samsung TV Plus",FIFA+ (720p)
 https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1367,15 +1367,15 @@ https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png&h=250" tvg-id="pftv.c397d4c246c42bcccaf5" group-title="Samsung TV Plus",Fireplace Vibes (2160p) [Geo-blocked]
 https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200008RS_20260117T020353SQUARE.png&h=250" tvg-id="pftv.2aa08e7dd68227e30429" group-title="Samsung TV Plus",Flipping Nation (720p)
+#EXTINF:-1 tvg-id="pftv.2aa08e7dd68227e30429" group-title="Samsung TV Plus",Flipping Nation (720p)
 https://d21mkcgtx2frod.cloudfront.net/v1/aenetworks_flippingnation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200017MY_20260922T055601SQUARE.png&h=250" tvg-id="pftv.e999cfadfb61cfd9729a" group-title="Samsung TV Plus",Forensic Files (720p) [Geo-blocked]
 https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2700014QW_20261116T193843SQUARE.png&h=250" tvg-id="pftv.053eef072d2a69df75a3" group-title="Samsung TV Plus",Forged In Fire (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.053eef072d2a69df75a3" group-title="Samsung TV Plus",Forged In Fire (720p) [Geo-blocked]
 https://pb-7zbm16kmdn8iw.akamaized.net/v1/aenetworks_forgedinfire_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.47bad22764e81f235531" group-title="Samsung TV Plus",FOX Sports (1080p)
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700003L7_20250909T213109SQUARE.png&h=250" tvg-id="pftv.752a40385143a22193d3" group-title="Samsung TV Plus",FOX Weather (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.752a40385143a22193d3" group-title="Samsung TV Plus",FOX Weather (1080p) [Geo-blocked]
 https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8
 #EXTINF:-1 tvg-id="pftv.e071f3dbec2e7ad813a4" group-title="Samsung TV Plus",FreeTV Estelar (1080p)
 https://d38sud5af047z8.cloudfront.net/ftveu.m3u8
@@ -1387,21 +1387,21 @@ https://d32bh11mbsmi60.cloudfront.net/Game_Fish_TV.m3u8
 https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png&h=250" tvg-id="pftv.0b1e7a33c04463f03dd4" group-title="Samsung TV Plus",Genie K Drama (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US2000012KX&channel_id=newid_351&tp=samsung_tvplus
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png&h=250" tvg-id="pftv.4f20f7a7189e233ac837" group-title="Samsung TV Plus",Genie K Movie (1080p)
+#EXTINF:-1 tvg-id="pftv.4f20f7a7189e233ac837" group-title="Samsung TV Plus",Genie K Movie (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US200001137&channel_id=newid_350&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="pftv.bd4a9d7c6ce7fc0de429" group-title="Samsung TV Plus",Ghost Stories (720p)
 https://d3qindbjv75wld.cloudfront.net/v1/ae_networks_unxplainedzonehauntings_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.1026eb251486f8184183" group-title="Samsung TV Plus",GolfPass (1080p)
 https://d2icntm6fhxrry.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700011RE_20241203T004808SQUARE.png&h=250" tvg-id="pftv.25ca411ac906ddac6174" group-title="Samsung TV Plus",Gravitas Movies (1080p)
+#EXTINF:-1 tvg-id="pftv.25ca411ac906ddac6174" group-title="Samsung TV Plus",Gravitas Movies (1080p)
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000213P_20260421T133713SQUARE.png&h=250" tvg-id="pftv.c451a527eea77bbea6e9" group-title="Samsung TV Plus",Grit Xtra (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.c451a527eea77bbea6e9" group-title="Samsung TV Plus",Grit Xtra (1080p) [Geo-blocked]
 https://pb-7k9tqpp5wqdnj.akamaized.net/Grit_Xtra_US.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US44000027B_20250204T014310SQUARE.png&h=250" tvg-id="pftv.5562d9e6c6bbab0a3e7f" group-title="Samsung TV Plus",Grjngo (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.5562d9e6c6bbab0a3e7f" group-title="Samsung TV Plus",Grjngo (720p) [Geo-blocked]
 https://pb-rtme7tnh9wa6k.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508724A_20250325T014839SQUARE.png&h=250" tvg-id="pftv.cab52079a473ff63cc7a" group-title="Samsung TV Plus",Gusto TV (720p)
+#EXTINF:-1 tvg-id="pftv.cab52079a473ff63cc7a" group-title="Samsung TV Plus",Gusto TV (720p)
 https://d31d5kw64c7b6i.cloudfront.net/v1/gustotv_samsung/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200011W4_20240709T002126SQUARE.png&h=250" tvg-id="pftv.46491bf9dde31ce81bd2" group-title="Samsung TV Plus",Hagerty (1080p)
+#EXTINF:-1 tvg-id="pftv.46491bf9dde31ce81bd2" group-title="Samsung TV Plus",Hagerty (1080p)
 https://dqw6u0upa8l21.cloudfront.net/Hagerty.m3u8
 #EXTINF:-1 tvg-id="pftv.23b0002d2c9dc19d595d" group-title="Samsung TV Plus",Hallmark Movies & More (1080p) [Geo-blocked]
 https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
@@ -1411,7 +1411,7 @@ https://dil9xdvretp0f.cloudfront.net/index.m3u8
 https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2900003O3_20261008T213504SQUARE.png&h=250" tvg-id="pftv.d39bc7409490aa3ce097" group-title="Samsung TV Plus",Heartland (1080p) [Geo-blocked]
 https://pb-a0c87g3b3mtrw.akamaized.net/Heartland.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2900002Z7_20260421T142921SQUARE.png&h=250" tvg-id="pftv.dfbddfa9dff745124121" group-title="Samsung TV Plus",Hell's Kitchen (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.dfbddfa9dff745124121" group-title="Samsung TV Plus",Hell's Kitchen (1080p) [Geo-blocked]
 https://pb-lf7eocnc8ua2e.akamaized.net/Hells_Kitchen_SONO10.m3u8
 #EXTINF:-1 tvg-id="pftv.82615dfa4846742505a2" group-title="Samsung TV Plus",Historia (1080p)
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
@@ -1423,11 +1423,11 @@ https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
 https://d1klo92zvoj2of.cloudfront.net/v1/aenetworks_hoarders_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400015DO_20240520T214806SQUARE.png&h=250" tvg-id="pftv.221fe5cb41abcb518453" group-title="Samsung TV Plus",Hollywire (720p)
 https://di1slo8304ver.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC21000142T_20260901T055821SQUARE.png&h=250" tvg-id="pftv.4a473ccb39587624733a" group-title="Samsung TV Plus",Home Refresh (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.4a473ccb39587624733a" group-title="Samsung TV Plus",Home Refresh (720p) [Geo-blocked]
 https://pb-wedgbca8p66er.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3000006X5_20251219T231926SQUARE.png&h=250" tvg-id="pftv.a35f869a5d7bb3e162f8" group-title="Samsung TV Plus",Home.Made.Nation (720p)
+#EXTINF:-1 tvg-id="pftv.a35f869a5d7bb3e162f8" group-title="Samsung TV Plus",Home.Made.Nation (720p)
 https://d1kgo9l74vimu0.cloudfront.net/v1/aenetworks_ae_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700022M5_20241014T232157SQUARE.png&h=250" tvg-id="pftv.3c7c552152b04e278416" group-title="Samsung TV Plus",Homeful (1080p)
+#EXTINF:-1 tvg-id="pftv.3c7c552152b04e278416" group-title="Samsung TV Plus",Homeful (1080p)
 https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
 #EXTINF:-1 tvg-id="pftv.05e2af1db89bbfb3660c" group-title="Samsung TV Plus",Horror by ALTER (1080p)
 https://d3opw4b2eztyyq.cloudfront.net/playlist.m3u8
@@ -1435,13 +1435,13 @@ https://d3opw4b2eztyyq.cloudfront.net/playlist.m3u8
 https://d532j1ra4v4q9.cloudfront.net/SONO65.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900013AY_20260421T142012SQUARE.png&h=250" tvg-id="pftv.ec7cd423f7c6a7d8bef0" group-title="Samsung TV Plus",Hot Wheels Action (1080p)
 https://dtz4aepbew7ez.cloudfront.net/hotwh.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200009C2_20251209T230204SQUARE.png&h=250" tvg-id="pftv.3ce0841840b26425942a" group-title="Samsung TV Plus",Hungry (720p)
+#EXTINF:-1 tvg-id="pftv.3ce0841840b26425942a" group-title="Samsung TV Plus",Hungry (720p)
 https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US270000585_20250826T234529SQUARE.png&h=250" tvg-id="pftv.f6670f9f173a4a6d89e5" group-title="Samsung TV Plus",Hunter x Hunter (1080p)
 https://d190au8yjmla79.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700008H9_20250805T005807SQUARE.png&h=250" tvg-id="pftv.a9f34205c6e01cb758a1" group-title="Samsung TV Plus",I Survived… (720p)
 https://d1ewp56x5c748d.cloudfront.net/v1/aenetworks_i_survived_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB520002173_20260825T040228SQUARE.png&h=250" tvg-id="pftv.d61a006b566bad3dbcc3" group-title="Samsung TV Plus",Ice Road Truckers (720p)
+#EXTINF:-1 tvg-id="pftv.d61a006b566bad3dbcc3" group-title="Samsung TV Plus",Ice Road Truckers (720p)
 https://d27c7ivrw07fxl.cloudfront.net/v1/aenetworks_iceroadtruckers_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600024EO_20251006T225030SQUARE.png&h=250" tvg-id="pftv.a17ee8c16026867d3951" group-title="Samsung TV Plus",In Depth with Graham Bensinger (1080p)
 https://d3l6x4fdwxv0np.cloudfront.net/In_Depth_With_Graham_Bensinger.m3u8
@@ -1459,11 +1459,11 @@ https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 https://d3fe47ml3w3qj1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US11000020V_20260609T035031SQUARE.png&h=250" tvg-id="pftv.67ec7e0d3f8daffbd794" group-title="Samsung TV Plus",It’s Anime (1080p)
 https://d1isoijd9dbbf7.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400016CL_20250526T230404SQUARE.png&h=250" tvg-id="pftv.504aaf4485371c715f71" group-title="Samsung TV Plus",Jamie Oliver (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.504aaf4485371c715f71" group-title="Samsung TV Plus",Jamie Oliver (1080p) [Geo-blocked]
 https://pb-gxzycliwq14lw.akamaized.net/Jamie_Oliver.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US27000062U_20250826T234532SQUARE.png&h=250" tvg-id="pftv.ade9575cdad6be7ccad6" group-title="Samsung TV Plus",JoJo's Bizarre Adventure (1080p)
 https://d2kqaqstkr42e1.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000003HL_20250826T234502SQUARE.png&h=250" tvg-id="pftv.bb884a73c07b99303154" group-title="Samsung TV Plus",JOURNY TV (720p)
+#EXTINF:-1 tvg-id="pftv.bb884a73c07b99303154" group-title="Samsung TV Plus",JOURNY TV (720p)
 https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.a9cc4ace37e4611a3965" group-title="Samsung TV Plus",Just for Laughs GAGS (720p)
 https://dzmydakq7xf9n.cloudfront.net/playlist.m3u8
@@ -1485,15 +1485,15 @@ https://pb-6nrjkl2kyw4ki.akamaized.net/Kitchen_Nightmares.m3u8
 https://d35koolwpjpqaf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.ab1f754df1bf9a13b74a" group-title="Samsung TV Plus",Lifetime Movie Favorites (720p) [Geo-blocked]
 https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1600002OK_20260727T081354SQUARE.png&h=250" tvg-id="pftv.f51b8147e966e576943f" group-title="Samsung TV Plus",Lifetime Movies Love & Drama (1080p)
+#EXTINF:-1 tvg-id="pftv.f51b8147e966e576943f" group-title="Samsung TV Plus",Lifetime Movies Love & Drama (1080p)
 https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD170000771_20250805T005821SQUARE.png&h=250" tvg-id="pftv.730c0bf57fccef99981f" group-title="Samsung TV Plus",Little Women LA (1080p) [Geo-blocked]
 https://pb-dg3i75yovavc4.akamaized.net/Little_Women_LA.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US160000159_20261109T015518SQUARE.png&h=250" tvg-id="pftv.4889b54575001e9d54bf" group-title="Samsung TV Plus",Live PD Presents (1080p)
 https://d8o79xse42g9s.cloudfront.net/Live_PD_Presents.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300024TN_20261104T180507SQUARE.png&h=250" tvg-id="pftv.44867b4dd4cdb5e6dbb4" group-title="Samsung TV Plus",LiveNOW from FOX (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.44867b4dd4cdb5e6dbb4" group-title="Samsung TV Plus",LiveNOW from FOX (1080p) [Geo-blocked]
 https://pb-k5p02dtnr2162.akamaized.net/LiveNOW_from_FOX.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400005HY_20260421T143117SQUARE.png&h=250" tvg-id="pftv.0c27c9e82679a5de2fc1" group-title="Samsung TV Plus",Localish (1080p)
+#EXTINF:-1 tvg-id="pftv.0c27c9e82679a5de2fc1" group-title="Samsung TV Plus",Localish (1080p)
 https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png&h=250" tvg-id="pftv.97af0e2a08fc777f7e2d" group-title="Samsung TV Plus",Love Nature 4K (2160p) [Geo-blocked]
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
@@ -1511,7 +1511,7 @@ https://d217xu4o9hejvm.cloudfront.net/playlist.m3u8
 https://pb-zrn69przatyzi.akamaized.net/Matched_Married_Meet.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500002UB_20260421T141738SQUARE.png&h=250" tvg-id="pftv.6cd1d9f82654e6066fc2" group-title="Samsung TV Plus",Mattel Jr. (720p)
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3000007MT_20260609T214517SQUARE.png&h=250" tvg-id="pftv.305cd59390ee77169788" group-title="Samsung TV Plus",Maverick Black Cinema (720p)
+#EXTINF:-1 tvg-id="pftv.305cd59390ee77169788" group-title="Samsung TV Plus",Maverick Black Cinema (720p)
 https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.2118bd57ddf210395022" group-title="Samsung TV Plus",MeatEater (1080p)
 https://d7hbn1ntae5ib.cloudfront.net/playlist.m3u8
@@ -1523,7 +1523,7 @@ https://d18l78mi5ujmqr.cloudfront.net/playlist.m3u8
 https://pb-10d2295rjh7ki.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000204J_20260528T041536SQUARE.png&h=250" tvg-id="pftv.4e1815872d6290a56d48" group-title="Samsung TV Plus",Military Heroes (1080p)
 https://d25lps4m0jar17.cloudfront.net/Military_Heroes.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300067FX_20260929T044359SQUARE.png&h=250" tvg-id="pftv.676efaaf35651ec03cbc" group-title="Samsung TV Plus",Million Dollar Dream Home (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.676efaaf35651ec03cbc" group-title="Samsung TV Plus",Million Dollar Dream Home (1080p) [Geo-blocked]
 https://pb-tc6lcocnesxgi.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.afb30779c8f8ddcfc8bd" group-title="Samsung TV Plus",Miramax Channel (1080p) [Geo-blocked]
 https://pb-w5d3w3kisxahy.akamaized.net/playlist.m3u8
@@ -1533,11 +1533,11 @@ https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
 https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB11000015Q_20260414T005315SQUARE.png&h=250" tvg-id="pftv.110a89bab4e8edde5e18" group-title="Samsung TV Plus",Moonbug (1080p)
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png&h=250" tvg-id="pftv.9ec6f25a3cae333d4bf3" group-title="Samsung TV Plus",MotoGP Channel (1080p)
+#EXTINF:-1 tvg-id="pftv.9ec6f25a3cae333d4bf3" group-title="Samsung TV Plus",MotoGP Channel (1080p)
 https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000051M_20260602T091505SQUARE.png&h=250" tvg-id="pftv.f5b9363188dfced1c017" group-title="Samsung TV Plus",Mountain Men (1080p) [Geo-blocked]
 https://pb-tc97nokxg85ph.akamaized.net/Mountain_Men.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000117B_20241105T024212SQUARE.png&h=250" tvg-id="pftv.30054e4fbf637e0bdf79" group-title="Samsung TV Plus",MovieSphere (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.30054e4fbf637e0bdf79" group-title="Samsung TV Plus",MovieSphere (1080p) [Geo-blocked]
 https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8
 #EXTINF:-1 tvg-id="pftv.552ef944aeec9526ec9f" group-title="Samsung TV Plus",Mr. Bean Animated (1080p)
 https://d2t1w90tnft92.cloudfront.net/Mr_Bean_Animated.m3u8
@@ -1551,27 +1551,27 @@ https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsunghea
 https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
 #EXTINF:-1 tvg-id="pftv.55a290aa58189c66140b" group-title="Samsung TV Plus",Mythical 24/7 (1080p) [Geo-blocked]
 https://pb-dq7godyssgjuz.akamaized.net/Mythical247.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900018K6_20240520T223400SQUARE.png&h=250" tvg-id="pftv.8d77e0c213fd7437a348" group-title="Samsung TV Plus",MyTime Movie Network (1080p)
+#EXTINF:-1 tvg-id="pftv.8d77e0c213fd7437a348" group-title="Samsung TV Plus",MyTime Movie Network (1080p)
 https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000014IC_20260818T061229SQUARE.png&h=250" tvg-id="pftv.86c490e7e2842e9aa02b" group-title="Samsung TV Plus",Naruto (1080p)
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700021SM_20250505T232701SQUARE.png&h=250" tvg-id="pftv.64ccf70005a7506c489d" group-title="Samsung TV Plus",NASCAR Channel (1080p)
+#EXTINF:-1 tvg-id="pftv.64ccf70005a7506c489d" group-title="Samsung TV Plus",NASCAR Channel (1080p)
 https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
 #EXTINF:-1 tvg-id="pftv.9a7306359912164d4e7f" group-title="Samsung TV Plus",National Lampoon (1080p) [Geo-blocked]
 https://pb-4l6m6c7pca5dy.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB40000028E_20250325T014929SQUARE.png&h=250" tvg-id="pftv.c4648707608e969ff231" group-title="Samsung TV Plus",NBC LX Home (1080p)
+#EXTINF:-1 tvg-id="pftv.c4648707608e969ff231" group-title="Samsung TV Plus",NBC LX Home (1080p)
 https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20261104T180518SQUARE.png&h=250" tvg-id="pftv.971a5f06b9c077cfd482" group-title="Samsung TV Plus",NBC News NOW (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.971a5f06b9c077cfd482" group-title="Samsung TV Plus",NBC News NOW (1080p) [Geo-blocked]
 https://pb-o6czxr182vtiv.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="pftv.70cf33f9405f616acf1f" group-title="Samsung TV Plus",NBC Sports NOW (1080p)
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ30000122O_20260812T022135SQUARE.png&h=250" tvg-id="pftv.bb07abb43d441bd2cb83" group-title="Samsung TV Plus",NEW KMOVIES (1080p)
+#EXTINF:-1 tvg-id="pftv.bb07abb43d441bd2cb83" group-title="Samsung TV Plus",NEW KMOVIES (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ30000122O&channel_id=newid_342&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="pftv.e5df0ad619f5c6a43d53" group-title="Samsung TV Plus",NEW KPOP (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ3000013FJ&channel_id=newid_338&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="pftv.0b19e3f0f557cc6db86d" group-title="Samsung TV Plus",NFL Channel (1080p) [Geo-blocked]
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200019WF_20240528T020722SQUARE.png&h=250" tvg-id="pftv.443e3ecc34d3211966f7" group-title="Samsung TV Plus",NHRA TV (1080p)
+#EXTINF:-1 tvg-id="pftv.443e3ecc34d3211966f7" group-title="Samsung TV Plus",NHRA TV (1080p)
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200007QG_20260421T141947SQUARE.png&h=250" tvg-id="pftv.ef627395ea09d64a7c6a" group-title="Samsung TV Plus",Ninja Kidz (720p)
 https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
@@ -1587,7 +1587,7 @@ https://d14kyo3ex6k293.cloudfront.net/playlist.m3u8
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.044eecac8442c2a9f96b" group-title="Samsung TV Plus",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US8000024G_20260915T035051SQUARE.png&h=250" tvg-id="pftv.f89374c76ef8c306366c" group-title="Samsung TV Plus",OUTflix Movies (1080p)
+#EXTINF:-1 tvg-id="pftv.f89374c76ef8c306366c" group-title="Samsung TV Plus",OUTflix Movies (1080p)
 https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
 #EXTINF:-1 tvg-id="pftv.7ab7ceb5dbe412cf77fa" group-title="Samsung TV Plus",Outside TV (1080p)
 https://desdobebr2wri.cloudfront.net/Outside.m3u8
@@ -1595,19 +1595,19 @@ https://desdobebr2wri.cloudfront.net/Outside.m3u8
 https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
 #EXTINF:-1 tvg-id="pftv.d38400593a9775f465f5" group-title="Samsung TV Plus",Pac 12 Insider (1080p)
 https://pac12-samsungus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300003S3_20261120T235955SQUARE.png&h=250" tvg-id="pftv.f7e8a1774393c9dc2051" group-title="Samsung TV Plus",Pawn Stars (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.f7e8a1774393c9dc2051" group-title="Samsung TV Plus",Pawn Stars (720p) [Geo-blocked]
 https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200017GS_20240520T221538SQUARE.png&h=250" tvg-id="pftv.8a2a7c4efc7801b61266" group-title="Samsung TV Plus",PBS Antiques Roadshow (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.8a2a7c4efc7801b61266" group-title="Samsung TV Plus",PBS Antiques Roadshow (1080p) [Geo-blocked]
 https://pb-ft51qiiwihqtb.akamaized.net/PBS_Antiques_Roadshow.m3u8
 #EXTINF:-1 tvg-id="pftv.75b1bc4a05ff7e955546" group-title="Samsung TV Plus",PBS Digital Studios (1080p)
 https://d1l4qxz5lz9v2h.cloudfront.net/10501/88886029/hls/master.m3u8?ads.xumo_channelId=88886029
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US13000081O_20250915T233907SQUARE.png&h=250" tvg-id="pftv.02ce6c69664a152c2273" group-title="Samsung TV Plus",PBS Food (1080p)
+#EXTINF:-1 tvg-id="pftv.02ce6c69664a152c2273" group-title="Samsung TV Plus",PBS Food (1080p)
 https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US130000639_20251118T030559SQUARE.png&h=250" tvg-id="pftv.1e48bebb8d68fc2fa349" group-title="Samsung TV Plus",PBS Genealogy (1080p)
 https://d21xx25clbv3i1.cloudfront.net/PBS_Genealogy.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1300007KZ_20250729T010500SQUARE.png&h=250" tvg-id="pftv.ce73b483d6f6dfa5f078" group-title="Samsung TV Plus",PBS Nature (1080p)
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1300005MK_20250915T233905SQUARE.png&h=250" tvg-id="pftv.1b841e76eb14f1ddce72" group-title="Samsung TV Plus",PBS Travel (1080p)
+#EXTINF:-1 tvg-id="pftv.1b841e76eb14f1ddce72" group-title="Samsung TV Plus",PBS Travel (1080p)
 https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB520002604_20250325T015251SQUARE.png&h=250" tvg-id="pftv.bee806d85dddc54c3f17" group-title="Samsung TV Plus",Perform (720p)
 https://d3shpb2wdlx9qj.cloudfront.net/v1/aenetworks_perform_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1623,21 +1623,21 @@ https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 https://pb-xs4ais85724vy.akamaized.net/Pokeman.m3u8
 #EXTINF:-1 tvg-id="pftv.428627a42459e2ced55b" group-title="Samsung TV Plus",Portlandia (720p)
 https://d1uvnirn6lhs2f.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500017XQ_20240528T020725SQUARE.png&h=250" tvg-id="pftv.6943ba8f3919e39a2e5b" group-title="Samsung TV Plus",POWERNATION (1080p)
+#EXTINF:-1 tvg-id="pftv.6943ba8f3919e39a2e5b" group-title="Samsung TV Plus",POWERNATION (1080p)
 https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500004RC_20260714T040724SQUARE.png&h=250" tvg-id="pftv.1b46b227075e25181043" group-title="Samsung TV Plus",Project Runway (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.1b46b227075e25181043" group-title="Samsung TV Plus",Project Runway (1080p) [Geo-blocked]
 https://pb-w5i1ok5f9169m.akamaized.net/Project_Runway.m3u8
 #EXTINF:-1 tvg-id="pftv.f8a5a944f1098cc0907c" group-title="Samsung TV Plus",Pursuit UP (1080p)
 https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700019RN_20250819T224353SQUARE.png&h=250" tvg-id="pftv.5888f4bfaf4504ab448c" group-title="Samsung TV Plus",RACER Select (1080p)
+#EXTINF:-1 tvg-id="pftv.5888f4bfaf4504ab448c" group-title="Samsung TV Plus",RACER Select (1080p)
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US47000287B_20260421T143104SQUARE.png&h=250" tvg-id="pftv.f2d0481d31bb5ac3d1ba" group-title="Samsung TV Plus",Rachael Ray Presents (1080p)
+#EXTINF:-1 tvg-id="pftv.f2d0481d31bb5ac3d1ba" group-title="Samsung TV Plus",Rachael Ray Presents (1080p)
 https://dhy1wwavvr8nc.cloudfront.net/Rachel_Ray_Presents.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300015BY_20260915T035100SQUARE.png&h=250" tvg-id="pftv.7fcbc94e1098cb07116f" group-title="Samsung TV Plus",Rainbow Ruby (720p)
 https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US14000030Y_20260421T143149SQUARE.png&h=250" tvg-id="pftv.d11427ca98aeaae01cd5" group-title="Samsung TV Plus",Rainy Day Vibes (1080p)
 https://d2fbuk9n5icao0.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900002KF_20260421T133826SQUARE.png&h=250" tvg-id="pftv.96d62871c292cd3411f1" group-title="Samsung TV Plus",Real America's Voice (720p)
+#EXTINF:-1 tvg-id="pftv.96d62871c292cd3411f1" group-title="Samsung TV Plus",Real America's Voice (720p)
 https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC36000073J_20250701T224525SQUARE.png&h=250" tvg-id="pftv.5abb9796b234b63fe25f" group-title="Samsung TV Plus",RetroCrush (1080p)
 https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8
@@ -1659,11 +1659,11 @@ https://pb-vbv1er6nemjg9.akamaized.net/Rovr_Pets.m3u8
 https://dt1kh32hg3tft.cloudfront.net/v1/world_rugby_rugbypasstv_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000239N_20260414T005610SQUARE.png&h=250" tvg-id="pftv.9172792966ff8013f8a2" group-title="Samsung TV Plus",Ryan and Friends (1080p)
 https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700004Y0_20260421T133623SQUARE.png&h=250" tvg-id="pftv.699f88fda8f4ce310166" group-title="Samsung TV Plus",Salem News Channel (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.699f88fda8f4ce310166" group-title="Samsung TV Plus",Salem News Channel (1080p) [Geo-blocked]
 https://pb-v4mil672yaqlk.akamaized.net/Salem_News_Channel.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000043LH_20260907T200450SQUARE.png&h=250" tvg-id="pftv.d85d104e5c21d421daa3" group-title="Samsung TV Plus",Samsung Wild Life (720p) [Geo-blocked]
 https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000073N_20260421T133724SQUARE.png&h=250" tvg-id="pftv.37614e564d4f0c6fdebe" group-title="Samsung TV Plus",Scripps News (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.37614e564d4f0c6fdebe" group-title="Samsung TV Plus",Scripps News (720p) [Geo-blocked]
 https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300013KV_20260804T045818SQUARE.png&h=250" tvg-id="pftv.9438f55282632a93d110" group-title="Samsung TV Plus",Sensical Jr (1080p)
 https://d1p10fe1a9f857.cloudfront.net/Sensical_Jr.m3u8
@@ -1677,7 +1677,7 @@ https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8
 https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000004G8_20250415T010001SQUARE.png&h=250" tvg-id="pftv.049043325cb8e9a43b26" group-title="Samsung TV Plus",Shades of Black (1080p) [Geo-blocked]
 https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200021JM_20250401T004834SQUARE.png&h=250" tvg-id="pftv.60c5c58cfa7618d78797" group-title="Samsung TV Plus",Shout! TV (1080p)
+#EXTINF:-1 tvg-id="pftv.60c5c58cfa7618d78797" group-title="Samsung TV Plus",Shout! TV (1080p)
 https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD33000180S_20260915T035111SQUARE.png&h=250" tvg-id="pftv.4407987853c7d88fcd2e" group-title="Samsung TV Plus",Slugterra (720p)
 https://d19m5s4kmtxvps.cloudfront.net/master.m3u8
@@ -1691,7 +1691,7 @@ https://dtwdcugadwtnw.cloudfront.net/master.m3u8
 https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.37ba2bbb834569a75380" group-title="Samsung TV Plus",Stadium (720p)
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700006T2_20261002T182019SQUARE.png&h=250" tvg-id="pftv.124fcf8f40feb7873ac2" group-title="Samsung TV Plus",Storage Wars LA (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.124fcf8f40feb7873ac2" group-title="Samsung TV Plus",Storage Wars LA (720p) [Geo-blocked]
 https://pb-312sgyls2cddh.akamaized.net/v1/aenetworks_storagewarsla_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1400014N9_20260421T143205SQUARE.png&h=250" tvg-id="pftv.ecdc059b9aa4339f3519" group-title="Samsung TV Plus",Storm Vibes (1080p)
 https://d23gs0zonql31y.cloudfront.net/playlist.m3u8
@@ -1703,11 +1703,11 @@ https://pb-zp5s7cka1vjrd.akamaized.net/Supermarket_Sweep.m3u8
 https://dgwfm675921lp.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2700013UK_20261106T175034SQUARE.png&h=250" tvg-id="pftv.e503903c631ee1563e83" group-title="Samsung TV Plus",Swamp People (1080p) [Geo-blocked]
 https://pb-fbdfahhani6sz.akamaized.net/Swamp_People.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD7000189R_20260714T040840SQUARE.png&h=250" tvg-id="pftv.bb068e91d759ab856489" group-title="Samsung TV Plus",Tastemade (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.bb068e91d759ab856489" group-title="Samsung TV Plus",Tastemade (1080p) [Geo-blocked]
 https://pb-rlo4if9lnjthw.akamaized.net/Tastemade.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200022W6_20240910T003655SQUARE.png&h=250" tvg-id="pftv.4f31e91483fe9b0bf7b0" group-title="Samsung TV Plus",Tastemade Home (1080p)
+#EXTINF:-1 tvg-id="pftv.4f31e91483fe9b0bf7b0" group-title="Samsung TV Plus",Tastemade Home (1080p)
 https://d3ca4qxsdzlrju.cloudfront.net/Tastemade_Home.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700017WC_20240910T003703SQUARE.png&h=250" tvg-id="pftv.7dc2063c7299b161b083" group-title="Samsung TV Plus",Tastemade Travel (1080p)
+#EXTINF:-1 tvg-id="pftv.7dc2063c7299b161b083" group-title="Samsung TV Plus",Tastemade Travel (1080p)
 https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US240000434_20250812T003525SQUARE.png&h=250" tvg-id="pftv.a09e98c6065105223389" group-title="Samsung TV Plus",Team Liquid (1080p)
 https://d3qzt5cx2j8lfl.cloudfront.net/playlist.m3u8
@@ -1727,13 +1727,13 @@ https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8
 https://pb-yxyesssss0re7.akamaized.net/v1/cinedigm_entertainment_corp_thebobrosschannel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.4da660c9782cbe6b5e8c" group-title="Samsung TV Plus",The Curse of Oak Island (1080p) [Geo-blocked]
 https://pb-jx22izjb024ns.akamaized.net/The_Curse_of_Oak_Island.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200022S1_20250415T010006SQUARE.png&h=250" tvg-id="pftv.93f1d98d59858363383f" group-title="Samsung TV Plus",The Design Network (1080p)
+#EXTINF:-1 tvg-id="pftv.93f1d98d59858363383f" group-title="Samsung TV Plus",The Design Network (1080p)
 https://d4483wsd7yl91.cloudfront.net/The_Design_Network.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000016Q_20240520T223423SQUARE.png&h=250" tvg-id="pftv.95c559d403251385a896" group-title="Samsung TV Plus",The First (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.95c559d403251385a896" group-title="Samsung TV Plus",The First (1080p) [Geo-blocked]
 https://pb-7dne0wn288z2f.akamaized.net/The_First.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3300011V9_20261008T213644SQUARE.png&h=250" tvg-id="pftv.c1afe3bd76b14d307d04" group-title="Samsung TV Plus",The First 48 (720p) [Geo-blocked]
 https://pb-bp21lplgw5225.akamaized.net/v1/ae_networks_first48_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3300008FX_20260421T133803SQUARE.png&h=250" tvg-id="pftv.58aed5d50d66b2546ba7" group-title="Samsung TV Plus",The Hill (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.58aed5d50d66b2546ba7" group-title="Samsung TV Plus",The Hill (1080p) [Geo-blocked]
 https://pb-aq5tqlshz44jr.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100009GT_20240520T214854SQUARE.png&h=250" tvg-id="pftv.803d32e930a9de377319" group-title="Samsung TV Plus",The Jack Hanna Channel (1080p) [Geo-blocked]
 https://pb-tdmd4j4zqfssc.akamaized.net/The_Jack_Hanna_Channel.m3u8
@@ -1741,7 +1741,7 @@ https://pb-tdmd4j4zqfssc.akamaized.net/The_Jack_Hanna_Channel.m3u8
 https://d38ng35fgglvfs.cloudfront.net/The_Jim_Rome_Show.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA2300001S8_20260414T005632SQUARE.png&h=250" tvg-id="pftv.1f6a73117c014627548a" group-title="Samsung TV Plus",The LEGO Channel (1080p)
 https://dh18i7whff86v.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500011SP_20250819T224356SQUARE.png&h=250" tvg-id="pftv.83d772855018b7461dc5" group-title="Samsung TV Plus",The Martha Stewart Channel (1080p)
+#EXTINF:-1 tvg-id="pftv.83d772855018b7461dc5" group-title="Samsung TV Plus",The Martha Stewart Channel (1080p)
 https://d1ob22c3xga9bf.cloudfront.net/Martha_Stewart_.m3u8
 #EXTINF:-1 tvg-id="pftv.0adda74e1bfabe2a5d6e" group-title="Samsung TV Plus",The NBA Channel (1080p) [Geo-blocked]
 https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8
@@ -1757,13 +1757,13 @@ https://pb-ii1ggyq6hduy9.akamaized.net/playlist.m3u8
 https://pb-7ien6yaxy2am1.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.e33bd63e9762e9db7522" group-title="Samsung TV Plus",The Young Turks (TYT) (720p)
 https://tyt-samsungus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2100008CW_20260421T143231SQUARE.png&h=250" tvg-id="pftv.c765a7340df59f63c669" group-title="Samsung TV Plus",TheSorryGirls TV (1080p)
+#EXTINF:-1 tvg-id="pftv.c765a7340df59f63c669" group-title="Samsung TV Plus",TheSorryGirls TV (1080p)
 https://d11iia85bv1ffj.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC13000065U_20260127T205359SQUARE.png&h=250" tvg-id="pftv.5d18801727102ed72bcb" group-title="Samsung TV Plus",This Old House (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.5d18801727102ed72bcb" group-title="Samsung TV Plus",This Old House (1080p) [Geo-blocked]
 https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1300005T6_20250325T015323SQUARE.png&h=250" tvg-id="pftv.a2596f01fe076992e7e5" group-title="Samsung TV Plus",This Old House Makers (1080p)
+#EXTINF:-1 tvg-id="pftv.a2596f01fe076992e7e5" group-title="Samsung TV Plus",This Old House Makers (1080p)
 https://d1v8bveimipl8w.cloudfront.net/This_Old_House_Makers.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400020KC_20260324T032118SQUARE.png&h=250" tvg-id="pftv.e037129b0387813dfd27" group-title="Samsung TV Plus",Tiny House Nation (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.e037129b0387813dfd27" group-title="Samsung TV Plus",Tiny House Nation (720p) [Geo-blocked]
 https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000213_20251125T030856SQUARE.png&h=250" tvg-id="pftv.074ae2170059d000c1db" group-title="Samsung TV Plus",TMZ (1080p) [Geo-blocked]
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
@@ -1777,9 +1777,9 @@ https://pb-qon3pgefgm0aj.akamaized.net/playlist.m3u8
 https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-id="pftv.a8b9522ce7e47393cb56" group-title="Samsung TV Plus",Toon Goggles Junior (720p)
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400027NG_20261106T175046SQUARE.png&h=250" tvg-id="pftv.05d1f8d8d4219ccaef7e" group-title="Samsung TV Plus",Top Gear (720p)
+#EXTINF:-1 tvg-id="pftv.05d1f8d8d4219ccaef7e" group-title="Samsung TV Plus",Top Gear (720p)
 https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200027Z5_20260117T020411SQUARE.png&h=250" tvg-id="pftv.9ce860fc4c8354373a0e" group-title="Samsung TV Plus",Torque (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.9ce860fc4c8354373a0e" group-title="Samsung TV Plus",Torque (720p) [Geo-blocked]
 https://pb-57ztemps4qd39.akamaized.net/v1/aenetworks_torque_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png&h=250" tvg-id="pftv.6216f05d41e6fccfaa07" group-title="Samsung TV Plus",TruBlu (720p)
 https://dx5izydu5moez.cloudfront.net/playlist.m3u8
@@ -1835,9 +1835,9 @@ https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 https://d16xlk626t29pt.cloudfront.net/ABR.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400014LK_20240520T214723SQUARE.png&h=250" tvg-id="pftv.11d0b6ceece642bb96ef" group-title="Samsung TV Plus",WeatherSpy (720p)
 https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200020QF_20250623T224734SQUARE.png&h=250" tvg-id="pftv.3d4db0d56e86ce43ae3f" group-title="Samsung TV Plus",Western Bound (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.3d4db0d56e86ce43ae3f" group-title="Samsung TV Plus",Western Bound (1080p) [Geo-blocked]
 https://pb-idvkhrn30b0jf.akamaized.net/cw.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500003B0_20260421T133654SQUARE.png&h=250" tvg-id="pftv.7d8414869bbdcfa46801" group-title="Samsung TV Plus",Wild West TV (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="pftv.7d8414869bbdcfa46801" group-title="Samsung TV Plus",Wild West TV (1080p) [Geo-blocked]
 https://pb-7m2kwpwgu3dqf.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3800007CR_20260421T141712SQUARE.png&h=250" tvg-id="pftv.e1e5e49b57fe144dcefe" group-title="Samsung TV Plus",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
@@ -1845,7 +1845,7 @@ https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1400010S0_20260907T200456SQUARE.png&h=250" tvg-id="pftv.a05fccc23a3cba87eae6" group-title="Samsung TV Plus",Winter Vibes (1080p)
 https://d11iakikomyd5e.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400018LR_20241014T232200SQUARE.png&h=250" tvg-id="pftv.cd26bd27061a5903c6eb" group-title="Samsung TV Plus",Wipeout Xtra (1080p)
+#EXTINF:-1 tvg-id="pftv.cd26bd27061a5903c6eb" group-title="Samsung TV Plus",Wipeout Xtra (1080p)
 https://djoigjo2g1xzo.cloudfront.net/Wipeout_Xtra.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700010XK_20250915T233927SQUARE.png&h=250" tvg-id="pftv.2707d3d76b8048fe8336" group-title="Samsung TV Plus",Witness to Justice (720p)
 https://dxwldsv8fdzik.cloudfront.net/v1/aenetworks_witnesstojustice_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1887,9 +1887,9 @@ https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8
 https://d1xc25jm9e0l4b.cloudfront.net/XITE_Siempre_Latino.m3u8
 #EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100008DP_20240520T214902SQUARE.png&h=250" tvg-id="pftv.7d533b1644285e9ad224" group-title="Samsung TV Plus",Xplore (1080p)
 https://depdwjha9qyli.cloudfront.net/Xplore.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508706A_20260117T020334SQUARE.png&h=250" tvg-id="pftv.340cf93f97886711f517" group-title="Samsung TV Plus",Xtreme Outdoor Presented by HISTORY (720p)
+#EXTINF:-1 tvg-id="pftv.340cf93f97886711f517" group-title="Samsung TV Plus",Xtreme Outdoor Presented by HISTORY (720p)
 https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ4300005PJ_20260120T230333SQUARE.png&h=250" tvg-id="pftv.6ae9dfb41c86e788b063" group-title="Samsung TV Plus",Yahoo! Finance (1080p)
+#EXTINF:-1 tvg-id="pftv.6ae9dfb41c86e788b063" group-title="Samsung TV Plus",Yahoo! Finance (1080p)
 https://yahoo-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.29e5b140374470a07b96" group-title="Samsung TV Plus",Yahoo! Sports Network (1080p)
 https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
@@ -1961,7 +1961,7 @@ https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7e9fe2b4c7ba5869af6d60adbf4b7c86/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1657673284299_THIS_OLD_HOUSE_260x147.png" tvg-id="pftv.0d166310e4a619a2bea4" group-title="Roku Channel",This Old House (1080p)
 https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="pftv.6fbe31c1976807ceb75c" group-title="Roku Channel",Yahoo! Finance (1080p)
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/95d5bb77b57df738d4d4420d1538c5ce/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794007059035_YahooFinance_HUD_260x147.png" tvg-id="pftv.6fbe31c1976807ceb75c" group-title="Roku Channel",Yahoo! Finance (1080p)
 https://yahoo-roku-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pftv.4d4a4d42630d5967c18f" group-title="Xumo",AccuWeather Now (1080p) [Geo-blocked]
 https://accuweather-xumo.amagi.tv/playlist.m3u8
