@@ -1,6 +1,6 @@
 # Guide coverage
 
-Generated 2026-12-31T06:10:09.954727+00:00
+Generated 2026-12-31T16:21:39.473807+00:00
 
 870 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
@@ -178,7 +178,6 @@ Generated 2026-12-31T06:10:09.954727+00:00
 - Samsung TV Plus: Dr Phil's MeritTV (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Envoy FAST (720p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: FilmRise Westerns (720p) — No unambiguous provider channel match
-- Samsung TV Plus: Hallmark Movies & More (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: K Drama by CJ ENM (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: K Food by CJ ENM (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: K POP by CJ ENM (1080p) — No unambiguous provider channel match
@@ -190,6 +189,7 @@ Generated 2026-12-31T06:10:09.954727+00:00
 - Samsung TV Plus: Overtime (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Pac 12 Insider (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: PBS Digital Studios (1080p) — No unambiguous provider channel match
+- Samsung TV Plus: PFL (720p) — No unambiguous provider channel match
 - Samsung TV Plus: TED (1080p) — No unambiguous provider channel match
 - Samsung TV Plus: Tennis Channel 2 (1080p) [Geo-blocked] — No unambiguous provider channel match
 - Samsung TV Plus: The Young Turks (TYT) (720p) — No unambiguous provider channel match
