@@ -1,12 +1,12 @@
 # Guide coverage
 
-Generated 2026-12-31T16:21:39.473807+00:00
+Generated 2027-01-01T01:22:14.571910+00:00
 
-870 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
+867 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
 | Service | With schedules | Entries |
 |---|---:|---:|
-| Pluto TV | 396 | 399 |
+| Pluto TV | 393 | 399 |
 | Plex TV | 11 | 16 |
 | Tubi | 0 | 144 |
 | Samsung TV Plus | 362 | 391 |
@@ -19,6 +19,9 @@ Generated 2026-12-31T16:21:39.473807+00:00
 
 - Pluto TV: Ebony TV Drama (720p) — No unambiguous provider channel match
 - Pluto TV: GrowthDay Network (720p) — No unambiguous provider channel match
+- Pluto TV: HSN (720p) — No unambiguous provider channel match
+- Pluto TV: QVC — No unambiguous provider channel match
+- Pluto TV: QVC2 — No unambiguous provider channel match
 - Pluto TV: Stories by AMC — No unambiguous provider channel match
 - Plex TV: AFV (720p) — No unambiguous provider channel match
 - Plex TV: AMC Absolute Reality — No unambiguous provider channel match
