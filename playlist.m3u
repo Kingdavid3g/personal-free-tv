@@ -259,7 +259,7 @@ https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8
 https://jmp2.uk/plu-5bee1a7359ee03633e780238.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/664fd48894d5580008e45e7c/colorLogoPNG.png" tvg-id="pftv.a837fd4d89d3991b408c" group-title="Pluto TV",Dog Whisperer with Cesar Millan (720p)
 https://jmp2.uk/plu-664fd48894d5580008e45e7c.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64d1606b4c5ed80008e3b8b9/colorLogoPNG_1731835571308.png" tvg-id="pftv.7236dbffa5c78a3b4d08" group-title="Pluto TV",Dynasty
+#EXTINF:-1 tvg-id="pftv.7236dbffa5c78a3b4d08" group-title="Pluto TV",Dynasty
 https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 #EXTINF:-1 tvg-id="pftv.7849af57d224cbc87609" group-title="Pluto TV",Ebony TV Drama (720p)
 https://jmp2.uk/plu-6675c713fc3a46000863dde7.m3u8
@@ -687,13 +687,13 @@ https://jmp2.uk/plu-5f7791b8372da90007fd45e6.m3u8
 https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67352ed93a61d4000881f9fa/colorLogoPNG_1732662672508.png" tvg-id="pftv.dbf2e6ca89658fd5e327" group-title="Pluto TV",The Twilight Zone
 https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e82bb378601b80007b4bd78/colorLogoPNG.png" tvg-id="pftv.ae96401779c8b031f9c2" group-title="Pluto TV",The Walking Dead en español (720p)
+#EXTINF:-1 tvg-id="pftv.ae96401779c8b031f9c2" group-title="Pluto TV",The Walking Dead en español (720p)
 https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png" tvg-id="pftv.204305316bcd9f6221a8" group-title="Pluto TV",The Walking Dead Universe (720p)
 https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoPNG.png" tvg-id="pftv.c26f1348e1fa0f00e107" group-title="Pluto TV",The Wild Wild West
 https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6913e381b6bf26bb6e798c13/colorLogoPNG_1767310653556.png" tvg-id="pftv.43273a4ae15cf16a4ff9" group-title="Pluto TV",The X-Files
+#EXTINF:-1 tvg-id="pftv.43273a4ae15cf16a4ff9" group-title="Pluto TV",The X-Files
 https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png" tvg-id="pftv.1583de49c67bd5aaafcb" group-title="Pluto TV",This Old House
 https://jmp2.uk/plu-5d51e791b7dba3b2ae990ab2.m3u8
