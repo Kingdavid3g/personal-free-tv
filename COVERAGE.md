@@ -1,6 +1,6 @@
 # Guide coverage
 
-Generated 2027-01-01T22:13:40.955356+00:00
+Generated 2027-01-02T05:59:50.347121+00:00
 
 864 of 1167 playlist entries have upcoming programmes. Coverage is not a guarantee of gap-free schedules or playback. Matching is provider-specific; no cross-service schedule substitutions or fabricated programmes.
 
